@@ -62,9 +62,13 @@ const App= ()=>{
         repo.length>0 && (
           <div> 
             <h1> Repository Detail </h1>
-            {repo.map((val)=>{
-              <span><a href="">{val.name}</a></span>
-            })}
+            {repo.map((val) => (
+  <span key={val.id}>
+    <a href={val.html_url} target="_blank" rel="noreferrer">
+      {val.name}
+    </a>
+  </span>
+))}
           </div>
         )
       }

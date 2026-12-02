@@ -1,0 +1,223 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f8fa;
+  color: #24292f;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+/* Heading */
+.container > h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #24292f;
+  margin-bottom: 35px;
+}
+
+/* Search form */
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 45px;
+}
+
+form input {
+  width: 65%;
+  max-width: 550px;
+  padding: 14px 18px;
+  font-size: 1rem;
+  color: #24292f;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+form input::placeholder {
+  color: #8c959f;
+}
+
+form input:focus {
+  border-color: #0969da;
+  box-shadow: 0 0 0 3px rgba(9, 105, 218, 0.12);
+}
+
+form button {
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #0969da;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  background: #0550ae;
+  transform: translateY(-2px);
+}
+
+/* Profile section */
+.profile {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+
+.profile-data {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #d8dee4;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(140, 149, 159, 0.12);
+  transition: 0.3s ease;
+}
+
+.profile-data:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(140, 149, 159, 0.2);
+}
+
+/* Profile image */
+.profile-data img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #eaeef2;
+  margin-bottom: 20px;
+}
+
+/* Profile name */
+.profile-data h2 {
+  font-size: 1.5rem;
+  color: #24292f;
+  margin-bottom: 8px;
+}
+
+.profile-data h2:nth-of-type(2) {
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #656d76;
+}
+
+/* GitHub profile link */
+.profile-data a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 11px 22px;
+  color: #0969da;
+  background: #f6f8fa;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.profile-data a:hover {
+  background: #eaeef2;
+  border-color: #0969da;
+}
+
+/* Repository section */
+.repo {
+  margin-top: 30px;
+}
+
+.repo h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #24292f;
+  margin-bottom: 25px;
+}
+
+/* Repository cards */
+.repo span {
+  display: inline-block;
+  width: calc(33.33% - 20px);
+  margin: 10px;
+  vertical-align: top;
+}
+
+.repo a {
+  display: block;
+  padding: 18px 20px;
+  color: #0969da;
+  background: #ffffff;
+  border: 1px solid #d8dee4;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  box-shadow: 0 3px 10px rgba(140, 149, 159, 0.08);
+  transition: 0.3s ease;
+}
+
+.repo a:hover {
+  background: #f6f8fa;
+  border-color: #0969da;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(9, 105, 218, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 35px 10px;
+  }
+
+  .container > h1 {
+    font-size: 2rem;
+  }
+
+  .repo span {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 500px) {
+  form {
+    flex-direction: column;
+  }
+
+  form input,
+  form button {
+    width: 100%;
+    max-width: none;
+  }
+
+  .repo span {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .profile-data {
+    padding: 25px 15px;
+  }
+}
